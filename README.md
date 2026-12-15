@@ -87,6 +87,7 @@ The following modern open-source command-line utilities, fuzzy searchers, shell 
 - **[Tealdeer](https://github.com/dbrgn/tealdeer)** [![Stars](https://img.shields.io/github/stars/dbrgn/tealdeer?style=social&color=white)](https://github.com/dbrgn/tealdeer/stargazers) — Very fast implementation of `tldr` in Rust providing practical, example-based cheat-sheets for commands.
 - **[Kilobat CLI](https://github.com/seifip/kilobat-cli)** [![Stars](https://img.shields.io/github/stars/seifip/kilobat-cli?style=social&color=white)](https://github.com/seifip/kilobat-cli/stargazers) — macOS network diagnostics with host checks and JSON output.
 - **[The Bleep](https://github.com/stamparm/thebleep)** [![Stars](https://img.shields.io/github/stars/stamparm/thebleep?style=social&color=white)](https://github.com/stamparm/thebleep/stargazers) — Safe-by-default successor to The Fuck that asks before executing suggested command fixes.
+- **[12happy CLI](https://github.com/12happyhq/12happy-cli)** [![Stars](https://img.shields.io/github/stars/12happyhq/12happy-cli?style=social&color=white)](https://github.com/12happyhq/12happy-cli/stargazers) — Checks whether a URL answers from New York, Amsterdam and Tel Aviv (`npx 12happy check <url>`), with JSON output and exit codes for CI; MIT, no account.
 
 ---
 
